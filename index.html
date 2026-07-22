@@ -13,25 +13,77 @@
     box-sizing:border-box;
 }
 
+:root{
+
+    --bg:
+    linear-gradient(
+        135deg,
+        #f8fafc,
+        #ffffff,
+        #e0f2fe
+    );
+
+    --glass:
+    rgba(255,255,255,0.45);
+
+    --text:#111827;
+
+    --input:
+    rgba(255,255,255,0.65);
+
+}
+
+
+body.dark{
+
+
+    --bg:
+    linear-gradient(
+        135deg,
+        #020617,
+        #111827,
+        #0f172a
+    );
+
+
+    --glass:
+    rgba(255,255,255,0.12);
+
+
+    --text:#f8fafc;
+
+
+    --input:
+    rgba(0,0,0,0.35);
+
+}
+
 body{
+
 
     margin:0;
 
     min-height:100vh;
 
+
     font-family:
+
     -apple-system,
+
     BlinkMacSystemFont,
+
+    "SF Pro Display",
+
     "Segoe UI",
+
     Arial,
+
     sans-serif;
 
-    background:
-    linear-gradient(
-        135deg,
-        #f5f5f7,
-        #ffffff
-    );
+
+
+    background:var(--bg);
+
 
     display:flex;
 
@@ -39,66 +91,171 @@ body{
 
     align-items:center;
 
+
+    transition:.5s;
+
+
 }
+
+.theme-area{
+
+
+    position:fixed;
+
+    top:25px;
+
+    right:30px;
+
+}
+
+.switch{
+
+
+    width:62px;
+
+    height:34px;
+
+
+    background:
+
+    rgba(120,120,128,.25);
+
+
+    border-radius:50px;
+
+
+    padding:3px;
+
+
+    backdrop-filter:blur(20px);
+
+
+    cursor:pointer;
+
+
+    transition:.4s;
+
+
+}
+
+.switch span{
+
+
+    display:block;
+
+
+    width:28px;
+
+    height:28px;
+
+
+    border-radius:50%;
+
+
+    background:white;
+
+
+    box-shadow:
+
+    0 4px 12px rgba(0,0,0,.25);
+
+
+    transition:.4s;
+
+}
+
+body.dark .switch{
+
+
+    background:#007aff;
+
+
+}
+
+
+body.dark .switch span{
+
+
+    transform:translateX(28px);
+
+}
+
 .wrapper{
+
 
     width:90%;
 
-    max-width:900px;
+    max-width:1000px;
 
 }
+
 .title{
 
     text-align:center;
 
-    margin-bottom:30px;
+    color:var(--text);
 
-    color:#222;
-
+    margin-bottom:35px;
 }
+
 .container{
+
 
     display:flex;
 
-    gap:25px;
+    gap:30px;
 
-    justify-content:center;
 
 }
-
-/* Glass Box */
 
 .box{
-    width:380px;
-    padding:20px;
 
-    background:
-    rgba(255,255,255,0.65);
 
-    border-radius:25px;
+    flex:1;
+
+    padding:25px;
+
+    border-radius:32px;
+
+    background:var(--glass);
 
     backdrop-filter:
-    blur(20px);
+
+    blur(35px);
 
     -webkit-backdrop-filter:
-    blur(20px);
-    box-shadow:
-    0 20px 40px
-    rgba(0,0,0,0.12);
 
-    transition:
-    all .35s ease;
+    blur(35px);
+
+    border:
+
+    1px solid
+
+    rgba(255,255,255,.35);
+
+    box-shadow:
+
+    0 25px 70px
+
+    rgba(0,0,0,.15);
+
+    transition:.4s;
+
 }
+
 .box:hover{
 
-    transform:
-    translateY(-12px);
 
+    transform:
+
+    translateY(-10px);
 
     box-shadow:
 
-    0 35px 60px
-    rgba(0,0,0,0.18);
+    0 40px 90px
+
+    rgba(0,0,0,.25);
+
 
 }
 
@@ -106,68 +263,79 @@ h3{
 
     text-align:center;
 
-    color:#333;
+    color:var(--text);
+
 }
 
 textarea{
 
     width:100%;
 
-    height:350px;
-
-
-    padding:15px;
-
-
-    font-size:16px;
-
+    height:360px;
 
     border:none;
-
 
     outline:none;
 
     resize:none;
 
-    border-radius:18px;
+    padding:18px;
 
-    background:
+    font-size:16px;
 
-    rgba(255,255,255,0.8);
+    border-radius:25px;
 
+    background:var(--input);
 
-    box-shadow:
+    color:var(--text);
 
-    inset 0 0 10px
-    rgba(0,0,0,0.05);
+    backdrop-filter:
+
+    blur(20px);
 
 }
 
 .buttons{
 
+
     text-align:center;
 
-    margin-top:25px;
+
+    margin-top:30px;
+
 
 }
 
 button{
 
-    padding:12px 25px;
 
-    margin:5px;
+    padding:
+
+    13px 30px;
+
+    margin:6px;
 
     border:none;
 
-    border-radius:15px;
+    border-radius:25px;
 
-    background:#007aff;
-  
-color:white;
+    background:
 
-    font-size:15px;
+    linear-gradient(
+
+    135deg,
+
+    #007aff,
+
+    #34c759
+
+    );
+
+    color:white;
 
     cursor:pointer;
+
+    font-size:15px;
 
     transition:.3s;
 
@@ -176,66 +344,83 @@ color:white;
 button:hover{
 
     transform:
-    translateY(-3px);
 
-    opacity:.85;
+    translateY(-4px)
+
+    scale(1.03);
+
 
 }
 
-@media(max-width:850px){
+@media(max-width:800px){
+
+
 .container{
+
 
     flex-direction:column;
 
-    align-items:center;
-
-}
-
-
-.box{
-
-    width:90%;
-
 }
 
 }
+
 
 </style>
 
+
 </head>
+
 
 <body>
 
+
+<div class="theme-area">
+
+<div class="switch" onclick="toggleTheme()">
+
+<span></span>
+
+</div>
+
+</div>
+
+
 <div class="wrapper">
+
+
 <h1 class="title">
+
 Phone Number Formatter
+
 </h1>
 
+
 <div class="container">
-<!-- LEFT INPUT -->
 
 <div class="box">
 
 <h3>
-Paste Phone Numbers
+
+Phone Number Input
+
 </h3>
 
 <textarea
 
 id="input"
 
-placeholder="Paste phone numbers here...">
+placeholder="Paste phone numbers here">
 
 </textarea>
 
 </div>
 
-<!-- RIGHT OUTPUT -->
-
 <div class="box">
 
 <h3>
+
 Formatted Number
+
 </h3>
 
 <textarea
@@ -258,9 +443,15 @@ Convert
 
 </button>
 
+<button onclick="copyResult()">
+
+Copy
+
+</button>
+
 <button onclick="exportCSV()">
 
-Export Excel
+Excel Export
 
 </button>
 
@@ -269,93 +460,135 @@ Export Excel
 </div>
 
 <script>
+
 function mmToEng(str){
-const mm = [
 
-'၀','၁','၂','၃','၄',
+const mm=[
 
-'၅','၆','၇','၈','၉'
+"၀","၁","၂","၃","၄",
+
+"၅","၆","၇","၈","၉"
 
 ];
 
+
 for(let i=0;i<10;i++){
 
-str =
+str=
+
 str.split(mm[i]).join(i);
 
 }
 
 return str;
 
+
 }
 
 
 function cleanPhone(phone){
 
-phone = mmToEng(phone);
-phone =
-phone.replace(/\s+/g,'');
-phone =
-phone.replace(/-/g,'');
-phone =
-phone.replace(/[^\d]/g,'');
-/*
-Remove extra zero before 9
+phone=mmToEng(phone);
 
-Examples:
+phone=
 
-009778840099
-0009778840099
+phone.replace(/\s+/g,"");
 
-become
+phone=
 
-09778840099
+phone.replace(/-/g,"");
 
-*/
-phone =
+phone=
+
+phone.replace(/[^\d]/g,"");
+
+phone=
+
 phone.replace(/^0+9/,"09");
+
 if(phone.startsWith("9")){
-phone =
-"0"+phone;
+
+phone="0"+phone;
+
 }
+
 return phone;
+
 }
+
 function convertNumbers(){
-let input =
+
+let data=
+
 document
+
 .getElementById("input")
+
 .value
-.split(/\r?\n/);
+
+.split(/\n/);
+
 let result=[];
-input.forEach(item=>{
-let phone =
+
+data.forEach(item=>{
+
+let phone=
+
 cleanPhone(item);
+
 if(phone!=""){
+
 result.push(phone);
+
 }
+
 });
+
 document
+
 .getElementById("output")
-.value =
+
+.value=
+
 result.join("\n");
+
+}
+
+function copyResult(){
+
+let text=
+
+document
+
+.getElementById("output");
+
+text.select();
+
+navigator.clipboard.writeText(
+
+text.value
+
+);
+
 }
 
 function exportCSV(){
+
 convertNumbers();
 
-let text =
+let data=
 
 document
+
 .getElementById("output")
+
 .value;
 
-let csv =
+let csv=
 
-"Phone Number\n"
+"Phone Number\n"+data;
 
-+ text;
-
-let blob =
+let blob=
 
 new Blob(
 
@@ -363,28 +596,43 @@ new Blob(
 
 {
 
-type:
-"text/csv;charset=utf-8;"
+type:"text/csv"
 
 }
 
 );
 
-let link =
+let link=
 
 document.createElement("a");
 
-link.href =
+link.href=
 
 URL.createObjectURL(blob);
 
-link.download =
+link.download=
 
 "PhoneNumbers.csv";
 
 link.click();
 
 }
+
+function toggleTheme(){
+
+document
+
+.body
+
+.classList
+
+.toggle("dark");
+
+
+}
+
 </script>
+
 </body>
+
 </html>
