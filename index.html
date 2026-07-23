@@ -9,7 +9,6 @@
 <title>Phone Number Formatter</title>
 
 
-<!-- Google Font -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
@@ -17,7 +16,6 @@
 
 
 <style>
-
 
 *{
     box-sizing:border-box;
@@ -27,49 +25,31 @@
 :root{
 
     --bg:
-    linear-gradient(
-        135deg,
-        #f8fafc,
-        #ffffff,
-        #e0f2fe
-    );
-
+    linear-gradient(135deg,#f8fafc,#ffffff,#e0f2fe);
 
     --glass:
-    rgba(255,255,255,0.45);
-
+    rgba(255,255,255,.45);
 
     --text:#111827;
 
-
     --input:
-    rgba(255,255,255,0.65);
+    rgba(255,255,255,.65);
 
 }
 
 
-
 body.dark{
 
-
     --bg:
-    linear-gradient(
-        135deg,
-        #020617,
-        #111827,
-        #0f172a
-    );
-
+    linear-gradient(135deg,#020617,#111827,#0f172a);
 
     --glass:
-    rgba(255,255,255,0.12);
-
+    rgba(255,255,255,.12);
 
     --text:#ffffff;
 
-
     --input:
-    rgba(0,0,0,0.35);
+    rgba(0,0,0,.35);
 
 }
 
@@ -77,19 +57,13 @@ body.dark{
 
 body{
 
-
     margin:0;
 
     min-height:100vh;
 
-
-    font-family:
-    "Poppins",
-    sans-serif;
-
+    font-family:"Poppins",sans-serif;
 
     background:var(--bg);
-
 
     display:flex;
 
@@ -97,10 +71,11 @@ body{
 
     align-items:center;
 
-
     transition:.5s;
 
 }
+
+
 
 
 .theme-area{
@@ -117,28 +92,17 @@ body{
 
 .switch{
 
-
     width:62px;
 
     height:34px;
 
-
-    background:
-
-    rgba(120,120,128,.25);
-
+    background:rgba(120,120,128,.25);
 
     border-radius:50px;
 
-
     padding:3px;
 
-
-    backdrop-filter:blur(20px);
-
-
     cursor:pointer;
-
 
 }
 
@@ -146,24 +110,15 @@ body{
 
 .switch span{
 
-
     display:block;
 
     width:28px;
 
     height:28px;
 
-
     background:white;
 
-
     border-radius:50%;
-
-
-    box-shadow:
-
-    0 4px 12px rgba(0,0,0,.25);
-
 
     transition:.4s;
 
@@ -190,7 +145,6 @@ body.dark .switch span{
 
 .wrapper{
 
-
     width:90%;
 
     max-width:1000px;
@@ -200,66 +154,51 @@ body.dark .switch span{
 
 
 
-/* Google Color Title */
-
 
 .title{
 
-
     text-align:center;
-
-
-    margin-bottom:35px;
-
 
     font-size:48px;
 
-
     font-weight:800;
-
 
     letter-spacing:2px;
 
-
     text-transform:uppercase;
 
+    margin-bottom:35px;
 
 
     background:
 
     linear-gradient(
 
-        90deg,
+    90deg,
 
-        #4285F4,
+    #4285F4,
 
-        #EA4335,
+    #EA4335,
 
-        #FBBC05,
+    #FBBC05,
 
-        #34A853
+    #34A853
 
     );
 
 
     -webkit-background-clip:text;
 
-
     -webkit-text-fill-color:transparent;
-
 
 }
 
 
 
 
-
-
 .container{
 
-
     display:flex;
-
 
     gap:30px;
 
@@ -269,103 +208,55 @@ body.dark .switch span{
 
 .box{
 
-
     flex:1;
-
 
     padding:25px;
 
-
     border-radius:32px;
-
 
     background:var(--glass);
 
-
     backdrop-filter:blur(35px);
-
-
-    border:
-
-    1px solid rgba(255,255,255,.35);
-
-
 
     box-shadow:
 
     0 25px 70px rgba(0,0,0,.15);
 
-
-
-    transition:.4s;
-
 }
-
-
-
-.box:hover{
-
-
-    transform:translateY(-10px);
-
-
-    box-shadow:
-
-    0 40px 90px rgba(0,0,0,.25);
-
-}
-
 
 
 
 h3{
 
-
     text-align:center;
 
-
     color:var(--text);
-
 
 }
 
 
 
-
-
 textarea{
-
 
     width:100%;
 
-
     height:360px;
-
 
     border:none;
 
-
     outline:none;
-
 
     resize:none;
 
-
-
     padding:18px;
-
 
     font-size:16px;
 
-
     border-radius:25px;
-
 
     background:var(--input);
 
-
     color:var(--text);
-
 
     font-family:"Poppins",sans-serif;
 
@@ -374,12 +265,9 @@ textarea{
 
 
 
-
 .buttons{
 
-
     text-align:center;
-
 
     margin-top:30px;
 
@@ -387,87 +275,53 @@ textarea{
 
 
 
-
-
 button{
 
-
-    padding:
-
-    13px 30px;
-
-
+    padding:13px 30px;
 
     margin:6px;
 
-
-
     border:none;
-
 
     border-radius:25px;
 
-
     background:
-
 
     linear-gradient(
 
-        135deg,
+    135deg,
 
-        #4285F4,
+    #4285F4,
 
-        #34A853
+    #34A853
 
     );
 
-
-
     color:white;
-
 
     cursor:pointer;
 
-
-    font-size:15px;
-
-
     font-weight:600;
 
-
-    transition:.3s;
-
-
 }
-
 
 
 
 button:hover{
 
-
-    transform:
-
-    translateY(-4px)
-
-    scale(1.03);
-
+    transform:translateY(-3px);
 
 }
-
 
 
 
 @media(max-width:800px){
 
-
 .container{
-
 
     flex-direction:column;
 
 }
-
 
 
 .title{
@@ -476,9 +330,7 @@ button:hover{
 
 }
 
-
 }
-
 
 
 
@@ -492,9 +344,7 @@ button:hover{
 <body>
 
 
-
 <div class="theme-area">
-
 
 <div class="switch" onclick="toggleTheme()">
 
@@ -502,8 +352,8 @@ button:hover{
 
 </div>
 
-
 </div>
+
 
 
 
@@ -518,33 +368,20 @@ Phone Number Formatter
 
 
 
+
 <div class="container">
 
 
-
 <div class="box">
 
-
-<h3>
-
-PHONE NUMBER INPUT
-
-</h3>
+<h3>PHONE NUMBER INPUT</h3>
 
 
-
-<textarea
-
-id="input"
-
-placeholder="Paste phone numbers here">
-
-</textarea>
-
+<textarea id="input"
+placeholder="Paste phone numbers here"></textarea>
 
 
 </div>
-
 
 
 
@@ -552,28 +389,18 @@ placeholder="Paste phone numbers here">
 <div class="box">
 
 
-<h3>
-
-FORMATTED NUMBER
-
-</h3>
+<h3>FORMATTED NUMBER</h3>
 
 
-
-<textarea
-
-id="output"
-
-readonly>
-
-</textarea>
-
+<textarea id="output" readonly></textarea>
 
 
 </div>
 
 
 </div>
+
+
 
 
 <div class="buttons">
@@ -586,11 +413,13 @@ CONVERT
 </button>
 
 
+
 <button onclick="copyResult()">
 
 COPY
 
 </button>
+
 
 
 <button onclick="exportCSV()">
@@ -610,8 +439,8 @@ EXCEL EXPORT
 
 
 
-<script>
 
+<script>
 
 
 function mmToEng(str){
@@ -628,18 +457,14 @@ const mm=[
 
 for(let i=0;i<10;i++){
 
-
 str=str.split(mm[i]).join(i);
-
 
 }
 
 
 return str;
 
-
 }
-
 
 
 
@@ -652,22 +477,21 @@ phone=mmToEng(phone);
 
 phone=phone.replace(/\s+/g,"");
 
-
 phone=phone.replace(/-/g,"");
-
 
 phone=phone.replace(/[^\d]/g,"");
 
 
 
+phone=phone.replace(/^0+9/,"9");
+
+
+
 if(phone.startsWith("9")){
 
-
-phone="0"+phone;
-
+    phone="0"+phone;
 
 }
-
 
 
 return phone;
@@ -677,16 +501,10 @@ return phone;
 
 
 
-
-
-
-
 function convertNumbers(){
 
 
-let data=
-
-document
+let data=document
 
 .getElementById("input")
 
@@ -703,17 +521,13 @@ let result=[];
 data.forEach(item=>{
 
 
-let phone=
-
-cleanPhone(item);
+let phone=cleanPhone(item);
 
 
 
 if(phone!=""){
 
-
 result.push(phone);
-
 
 }
 
@@ -726,13 +540,10 @@ document
 
 .getElementById("output")
 
-.value=
-
-result.join("\n");
+.value=result.join("\n");
 
 
 }
-
 
 
 
@@ -742,26 +553,16 @@ result.join("\n");
 function copyResult(){
 
 
-let text=
-
-document.getElementById("output");
-
+let text=document.getElementById("output");
 
 
 text.select();
 
 
-
-navigator.clipboard.writeText(
-
-text.value
-
-);
+navigator.clipboard.writeText(text.value);
 
 
 }
-
-
 
 
 
@@ -770,69 +571,42 @@ text.value
 function exportCSV(){
 
 
-
 convertNumbers();
 
 
-
-let data=
-
-document
+let data=document
 
 .getElementById("output")
 
 .value;
 
 
-
-let csv=
-
-"Phone Number\n"+data;
+let csv="Phone Number\n"+data;
 
 
-
-let blob=
-
-new Blob(
+let blob=new Blob(
 
 [csv],
 
-{
-
-type:"text/csv"
-
-}
+{type:"text/csv"}
 
 );
 
 
 
-let link=
-
-document.createElement("a");
+let link=document.createElement("a");
 
 
-
-link.href=
-
-URL.createObjectURL(blob);
+link.href=URL.createObjectURL(blob);
 
 
-
-link.download=
-
-"PhoneNumbers.csv";
-
+link.download="PhoneNumbers.csv";
 
 
 link.click();
 
 
-
 }
-
-
-
 
 
 
@@ -840,13 +614,7 @@ link.click();
 function toggleTheme(){
 
 
-document
-
-.body
-
-.classList
-
-.toggle("dark");
+document.body.classList.toggle("dark");
 
 
 }
